@@ -11,8 +11,10 @@ from googleapiclient.discovery import build
 st.set_page_config(page_title="유튜브 댓글 분석기", page_icon="☁️", layout="wide")
 
 # --- 한국어 폰트 자동 다운로드 설정 ---
-FONT_PATH = "NanumGothic.ttf"
-FONT_URL = "https://github.com/googlefonts/nanumgothic/raw/main/fonts/NanumGothic-Regular.ttf"
+# 기존에 잘못 다운받아진 파일을 피하기 위해 파일명을 v2로 변경
+FONT_PATH = "NanumGothic_v2.ttf" 
+# 확실하게 다운로드되는 네이버 공식 웹폰트 링크로 변경
+FONT_URL = "https://hangeul.pstatic.net/hangeul_static/webfont/NanumGothic/NanumGothic.ttf"
 
 @st.cache_resource
 def load_font():
